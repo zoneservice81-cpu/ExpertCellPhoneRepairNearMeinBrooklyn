@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Zone Service & Repairs - Expert Cell Phone Repair Near Me in Brooklyn, NY</title>
+    <meta name="description" content="Expert cell phone repair shop in Brooklyn, NY. iPhone repair, iPad repair, laptop repair, and gaming console repair services. Fast, reliable repairs at 1722 Kings Hwy. Call 347-492-4181 today!">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2C2C2C;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: #FAF7F2;
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #FAF7F2 0%, #FFFFFF 100%);
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 20px rgba(139, 21, 56, 0.15);
+            z-index: 1000;
+            animation: slideDown 0.6s ease-out;
+            border-bottom: 2px solid #D4AF87;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            box-shadow: 0 8px 20px rgba(212, 175, 135, 0.4);
+            border: 3px solid #D4AF87;
+            object-fit: cover;
+        }
+
+        .brand-name {
+            color: #8B1538;
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn-header {
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-phone {
+            background: linear-gradient(135deg, #D4AF87 0%, #C9A961 100%);
+            color: #2C2C2C;
+            box-shadow: 0 4px 15px rgba(212, 175, 135, 0.4);
+        }
+
+        .btn-phone:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(212, 175, 135, 0.6);
+        }
+
+        .btn-website {
+            background: transparent;
+            color: #D4AF87;
+            border: 2px solid #D4AF87;
+        }
+
+        .btn-website:hover {
+            background: #D4AF87;
+            color: #2C2C2C;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #8B1538 0%, #6B0F2E 50%, #4A0A1F 100%);
+            padding: 8rem 2rem 6rem;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(212, 175, 135, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(212, 175, 135, 0.1) 0%, transparent 50%);
+            animation: shimmer 8s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #FAF7F2;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .hero-subheading {
+            font-size: 1.5rem;
+            color: #D4AF87;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-hero {
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #D4AF87 0%, #C9A961 100%);
+            color: #2C2C2C;
+            box-shadow: 0 6px 25px rgba(212, 175, 135, 0.5);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(212, 175, 135, 0.7);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #D4AF87;
+            border: 2px solid #D4AF87;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(212, 175, 135, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: #8B1538;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #6B0F2E;
+            text-align: center;
+            margin-bottom: 4rem;
+            font-family: 'Arial', sans-serif;
+            font-weight: 300;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 3rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2C2C2C;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text a {
+            color: #8B1538;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .about-text a:hover {
+            color: #D4AF87;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(139, 21, 56, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .about-image:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(139, 21, 56, 0.3);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FAF7F2 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(139, 21, 56, 0.1);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(212, 175, 135, 0.2);
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 45px rgba(139, 21, 56, 0.2);
+            border-color: #D4AF87;
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            color: #8B1538;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.7;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .service-card a {
+            color: #8B1538;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .service-card a:hover {
+            color: #D4AF87;
+        }
+
+        /* Blog Section */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .blog-article {
+            background: #FFFFFF;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(139, 21, 56, 0.1);
+            border-left: 4px solid #D4AF87;
+            transition: all 0.3s ease;
+        }
+
+        .blog-article:hover {
+            box-shadow: 0 12px 35px rgba(139, 21, 56, 0.2);
+            transform: translateX(5px);
+        }
+
+        .blog-article h3 {
+            font-size: 1.8rem;
+            color: #8B1538;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .blog-article p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            margin-bottom: 1.5rem;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(139, 21, 56, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 6px 25px rgba(139, 21, 56, 0.15);
+        }
+
+        .faq-question {
+            background: linear-gradient(135deg, #8B1538 0%, #6B0F2E 100%);
+            color: #FAF7F2;
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            font-size: 1.3rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: linear-gradient(135deg, #6B0F2E 0%, #8B1538 100%);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 2rem;
+            color: #D4AF87;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 2rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .faq-answer.active {
+            max-height: 500px;
+            padding: 1.5rem 2rem;
+        }
+
+        .faq-answer p {
+            color: #2C2C2C;
+            line-height: 1.7;
+        }
+
+        /* Location Section */
+        .location-content {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(139, 21, 56, 0.2);
+            height: 500px;
+            width: 100%;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #2C2C2C 0%, #1F1F1F 100%);
+            color: #FAF7F2;
+            padding: 4rem 2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(139, 21, 56, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(212, 175, 135, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-section {
+            text-align: center;
+        }
+
+        .footer-section h3 {
+            color: #D4AF87;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #FAF7F2;
+            text-decoration: none;
+            line-height: 2;
+            font-family: 'Arial', sans-serif;
+            display: block;
+            transition: all 0.3s ease;
+            margin: 0.5rem 0;
+        }
+
+        .footer-section a:hover {
+            color: #D4AF87;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(212, 175, 135, 0.3);
+            color: #D4AF87;
+            font-family: 'Arial', sans-serif;
+            position: relative;
+            z-index: 1;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid,
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subheading {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .about-images {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scroll Animation */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+        .animate-on-scroll.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <img src="https://s.floomby.com/uploads/s/281225/ZcxKHufJ.jpg?download=1&name=Screenshot-28-12-2025%2006:09:43.jpg" alt="Good Zone Service & Repairs Logo" class="logo">
+                <div class="brand-name">Good Zone Service & Repairs</div>
+            </div>
+            <div class="header-buttons">
+                <a href="tel:347-492-4181" class="btn-header btn-phone">Call: 347-492-4181</a>
+                <a href="https://goodzonerepairs.com/" target="_blank" class="btn-header btn-website">Visit Website</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Expert Cell Phone Repair Near Me in Brooklyn</h1>
+            <p class="hero-subheading">Fast, reliable repairs for iPhones, iPads, laptops, and gaming consoles. Professional service you can trust at 1722 Kings Hwy, Homecrest, Brooklyn, NY.</p>
+            <div class="hero-cta">
+                <a href="tel:347-492-4181" class="btn-hero btn-primary">Call Now: 347-492-4181</a>
+                <a href="https://goodzonerepairs.com/" class="btn-hero btn-secondary">Visit Our Website</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="animate-on-scroll">
+        <h2 class="section-title">About Us</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>At Good Zone Service & Repairs, we are your trusted <a href="https://goodzonerepairs.com/" target="_blank"><strong>cell phone repair near me</strong></a> destination in Brooklyn, NY. Located in the heart of Homecrest, we specialize in fast, affordable, and professional repair services for all your electronic devices. Our mission is to get your devices back in working order quickly so you can stay connected with what matters most.</p>
+                
+                <p>As the leading <a href="https://www.google.com/maps?cid=530705218954698587" target="_blank"><strong>mobile phone repair shop</strong></a> in the area, we handle everything from cracked iPhone screens to laptop hardware issues and gaming console repairs. Our experienced technicians use high-quality parts and proven repair techniques to ensure your devices function like new. We pride ourselves on transparent pricing, quick turnaround times, and exceptional customer service.</p>
+                
+                <p>Whether you need an <a href="https://goodzonerepairs.com/" target="_blank"><strong>iPhone repair near me</strong></a>, iPad screen replacement, MacBook repair, or PS5 console service, our team has the expertise to handle it all. We understand how frustrating device malfunctions can be, which is why we work efficiently without compromising quality. Every repair comes with a warranty, giving you peace of mind.</p>
+                
+                <p>At Good Zone Service & Repairs, customer satisfaction is our top priority. As your local <a href="https://www.google.com/maps?cid=530705218954698587" target="_blank"><strong>cell phone repair near me</strong></a> expert, we're committed to providing honest advice, fair pricing, and reliable repairs that stand the test of time. Visit us at 1722 Kings Hwy today and experience the difference professional repair service makes.</p>
+            </div>
+            <div class="about-images">
+                <img src="https://img.freepik.com/free-photo/electronic-technician-holds-two-identical-smartphones-comparison-one-hand-broken-another-new_613910-20299.jpg?ga=GA1.1.1604696966.1766902046&semt=ais_hybrid&w=740&q=80" alt="Cell Phone Repair Technician" class="about-image">
+                <img src="https://img.freepik.com/free-photo/repairman-uses-magnifier-tweezers-repair-damaged-smartphone-close-up-photo-disassembled-smartphone_613910-20862.jpg?ga=GA1.1.1604696966.1766902046" alt="Mobile Phone Repair Shop" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="animate-on-scroll">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>iPhone Repair Near Me</h3>
+                <p>Our <a href="https://goodzonerepairs.com/" target="_blank"><strong>iPhone repair near me</strong></a> service covers everything from cracked screens and battery replacements to charging port repairs and water damage restoration. We work on all iPhone models with quick turnaround times and high-quality OEM parts. Trust us to restore your iPhone to perfect working condition.</p>
+            </div>
+            <div class="service-card">
+                <h3>iPad Repair Near Me</h3>
+                <p>We specialize in <a href="https://www.google.com/maps?cid=530705218954698587" target="_blank"><strong>iPad repair near me</strong></a> services including screen replacements, battery issues, charging problems, and software troubleshooting. Our technicians handle all iPad generations with precision and care. Get your iPad fixed fast and affordably at our Brooklyn repair shop.</p>
+            </div>
+            <div class="service-card">
+                <h3>Laptop & MacBook Repair</h3>
+                <p>Our <a href="https://goodzonerepairs.com/" target="_blank"><strong>laptop repair near me</strong></a> and <strong>MacBook repair near me</strong> services include hardware replacements, software fixes, virus removal, and performance upgrades. Whether it's a broken screen, keyboard issue, or hard drive failure, we provide comprehensive solutions for all laptop brands. Fast, reliable repairs you can count on.</p>
+            </div>
+            <div class="service-card">
+                <h3>Samsung & Android Repair</h3>
+                <p>Looking for <a href="https://www.google.com/maps?cid=530705218954698587" target="_blank"><strong>Samsung repair near me</strong></a>? We repair all Samsung Galaxy models and Android devices with expert care. From screen replacements to battery swaps and motherboard repairs, we handle it all. Affordable pricing and quality parts guaranteed.</p>
+            </div>
+            <div class="service-card">
+                <h3>Gaming Console Repair</h3>
+                <p>Our <a href="https://goodzonerepairs.com/" target="_blank"><strong>PS5 repair near me</strong></a> and <strong>gaming console repair near me</strong> services cover PlayStation, Xbox, and Nintendo systems. We fix disc drive issues, overheating problems, connectivity errors, and controller malfunctions. Get back to gaming with our professional console repair service.</p>
+            </div>
+            <div class="service-card">
+                <h3>Computer & Apple Repair</h3>
+                <p>Need <a href="https://www.google.com/maps?cid=530705218954698587" target="_blank"><strong>computer repair near me</strong></a> or <strong>Apple repair near me</strong>? We provide desktop and Mac computer repair services including diagnostics, upgrades, and part replacements. Our team works on all major brands to keep your devices running smoothly and efficiently.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="animate-on-scroll">
+        <h2 class="section-title">Why Choose Good Zone Service & Repairs?</h2>
+        <div class="blog-grid">
+            <article class="blog-article">
+                <h3>Expert Technicians & Quality Parts</h3>
+                <p>As the top cell phone repair near me shop in Brooklyn, we employ certified technicians with years of experience in device repair. We use only high-quality, tested parts to ensure your repairs last. Our expertise covers iPhones, iPads, Samsung devices, laptops, MacBooks, and gaming consoles, guaranteeing professional results every time.</p>
+            </article>
+            <article class="blog-article">
+                <h3>Fast Turnaround & Affordable Pricing</h3>
+                <p>We understand that you need your device back quickly. Most repairs are completed the same day, often within hours. Our transparent pricing means no hidden fees or surprise charges. When searching for phone repair near me, you'll find we offer the best value without compromising quality.</p>
+            </article>
+            <article class="blog-article">
+                <h3>Warranty Protection & Customer Satisfaction</h3>
+                <p>Every repair at Good Zone Service & Repairs comes with a warranty for your peace of mind. We stand behind our work and are committed to 100% customer satisfaction. Located conveniently at 1722 Kings Hwy in Homecrest, we're your reliable mobile phone repair shop near me that truly cares about keeping you connected.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="animate-on-scroll">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">How long does a typical cell phone repair take?</div>
+                <div class="faq-answer">
+                    <p>Most cell phone repairs at Good Zone Service & Repairs are completed within 1-2 hours, depending on the issue. Common repairs like screen replacements and battery swaps are often done while you wait. For more complex repairs involving water damage or motherboard issues, we may need 24-48 hours to ensure thorough diagnostics and quality work.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you use original parts for iPhone and Samsung repairs?</div>
+                <div class="faq-answer">
+                    <p>Yes, we use high-quality OEM (Original Equipment Manufacturer) and premium aftermarket parts that meet or exceed original specifications. All parts come with a warranty to guarantee their quality and performance. We source our components from trusted suppliers to ensure your device functions perfectly after repair.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What types of devices do you repair?</div>
+                <div class="faq-answer">
+                    <p>We repair a wide range of devices including all iPhone and iPad models, Samsung and Android phones, MacBooks and laptops, desktop computers, and gaming consoles like PlayStation and Xbox. Whether it's a screen replacement, battery issue, software problem, or hardware malfunction, our technicians have the expertise to fix it.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you offer a warranty on repairs?</div>
+                <div class="faq-answer">
+                    <p>Absolutely! All repairs at Good Zone Service & Repairs come with a warranty covering both parts and labor. The warranty period varies depending on the type of repair, typically ranging from 30 to 90 days. If you experience any issues related to the repair during the warranty period, we'll fix it at no additional cost.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can you repair water-damaged phones?</div>
+                <div class="faq-answer">
+                    <p>Yes, we specialize in water damage repair for all phone models. Time is critical with water damage, so we recommend bringing your device in as soon as possible. Our technicians will perform a thorough diagnostic, clean the internal components, and replace any damaged parts. While not all water-damaged devices can be saved, we have a high success rate when addressed quickly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Location Section -->
+    <section id="location" class="animate-on-scroll">
+        <h2 class="section-title">Find Us on Google</h2>
+        <div class="location-content">
+            <div class="map-container">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3028.917393968538!2d-73.95854818806471!3d40.609646171289924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24494506685a3%3A0x75d7195b83d9f5b!2sGood%20Zone%20Service%20%26%20Repairs!5e0!3m2!1sen!2s!4v1766899689606!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p><strong>Good Zone Service & Repairs</strong></p>
+                <p>1722 Kings Hwy, Brooklyn, NY 11229</p>
+                <p><a href="tel:754-209-1354">347-492-4181</a></p>
+                <p><a href="https://www.goodzonerepairs.com/" target="_blank">www.goodzonerepairs.com</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="https://goodzonerepairs.com/">Macbook Pro Repair Homecrest </a>
+                <a href="https://goodzonerepairs.com/">Gaming Console Repair Homecrest</a>
+                <a href="https://goodzonerepairs.com/">Mobile Phone Repair Shop Homecrest </a>
+                <a href="https://goodzonerepairs.com/">Samsung Repair Homecrest</a>
+                <a href="https://goodzonerepairs.com/">Ipad Screen Repair Homecrest</a>
+                <a href="https://goodzonerepairs.com/">PS5 Repair Homecrest</a>
+            </div>
+            <div class="footer-section">
+                <h3>About Our Cell Phone Repair Near Me </h3>
+                <p>Good Zone Service & Repairs provides fast, reliable, and affordable cell phone repair near me services in Brooklyn, NY. From cracked screens to battery replacements, our expert technicians fix all major devices with precision and care.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Good Zone Service & Repairs
+</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isActive = answer.classList.contains('active');
+                
+                // Close all other FAQs
+                document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('active'));
+                document.querySelectorAll('.faq-question').forEach(q => q.classList.remove('active'));
+                
+                // Toggle current FAQ
+                if (!isActive) {
+                    answer.classList.add('active');
+                    question.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll Animation Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Service Cards Stagger Animation
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.1}s`;
+        });
+    </script>
+</body>
+</html>
